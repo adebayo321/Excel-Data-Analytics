@@ -18,7 +18,7 @@ This repository documents my learning journey — from complete beginner to job-
 | Chapter | Topic | Status |
 |--------|-------|--------|
 | Chapter 1 | Spreadsheets Intro | ✅ Complete |
-| Chapter 2 | Formulas & Functions | ⏳ Not started |
+| Chapter 2 | Formulas & Functions | ✅ Complete |
 | Chapter 3 | Charts & Graphs | ⏳ Not started |
 | Chapter 4 | Spreadsheets Advanced | ⏳ Not started |
 | Chapter 5 | Pivot Tables | ⏳ Not started |
